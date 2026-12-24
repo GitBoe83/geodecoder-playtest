@@ -34,7 +34,7 @@
 </main>
 <script>
 (function () {
-  const S = {"salt":"15903219a81008fde8d02838b531b5b2","rounds":1000000,"file":"game.bin?3e8d91f9e620"}, STORE = 'geodecoder.lock.v1';
+  const S = {"salt":"15903219a81008fde8d02838b531b5b2","rounds":1000000,"file":"game.bin?1b1f70898fd6"}, STORE = 'geodecoder.lock.v1';
   const el = (id) => document.getElementById(id), say = (t) => { el('say').textContent = t; };
   const busy = (on) => { el('go').disabled = on; };
   const hex = (b) => Array.from(new Uint8Array(b), (n) => n.toString(16).padStart(2, '0')).join('');
