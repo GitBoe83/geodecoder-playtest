@@ -34,7 +34,7 @@
 </main>
 <script>
 (function () {
-  const S = {"salt":"15903219a81008fde8d02838b531b5b2","rounds":1000000,"file":"game.bin?6cd585b06c83"}, STORE = 'geodecoder.lock.v1';
+  const S = {"salt":"15903219a81008fde8d02838b531b5b2","rounds":1000000,"file":"game.bin?3e8d91f9e620"}, STORE = 'geodecoder.lock.v1';
   const el = (id) => document.getElementById(id), say = (t) => { el('say').textContent = t; };
   const busy = (on) => { el('go').disabled = on; };
   const hex = (b) => Array.from(new Uint8Array(b), (n) => n.toString(16).padStart(2, '0')).join('');
@@ -54,7 +54,7 @@
     window.GeoOpen = open;
     document.open(); document.write(page); document.close();
   }
-  const failed = (e, wrong) => { busy(false); say(e.message === 'load' ? 'The game did not load. Check the connection and try again.' : wrong); };
+  const failed = (e, wrong) => { busy(false); say(e.message === 'load' ? 'The page did not load. Check the connection and try again.' : wrong); };
 
   el('form').addEventListener('submit', async (ev) => {
     ev.preventDefault();
