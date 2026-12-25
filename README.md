@@ -4,6 +4,7 @@ A test build of the game Geodecoder, version 0.26.0 (76615fe). The game files ar
 
 - The game sends nothing. Progress, play counts and feedback stay in the browser on the device.
 - A tester gives feedback by hand: the button "Copy" in the feedback form puts the report on the clipboard. Please put no names in it.
+- The folder `explodigoo/` is a test build of another game, Explodigoo. It is encrypted too and has its own notes.
 - The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester copies them.
 - The eye tracking is a part of the test. The camera is off until the tester starts it, and the browser asks first. The picture stays on the device. It is not saved and not sent.
 
