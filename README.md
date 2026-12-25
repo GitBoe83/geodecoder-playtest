@@ -1,6 +1,6 @@
 # Geodecoder playtest
 
-A test build of the game Geodecoder, version 0.26.0 (76615fe). The game files are encrypted: the page asks for a password.
+A test build of the game Geodecoder, version 0.27.1 (b213d6f). The game files are encrypted: the page asks for a password.
 
 - The game sends nothing. Progress, play counts and feedback stay in the browser on the device.
 - A tester gives feedback by hand: the button "Copy" in the feedback form puts the report on the clipboard. Please put no names in it.
