@@ -1,6 +1,6 @@
 # Explodigoo playtest
 
-A test build of the game Explodigoo, version 0.2.1 (e0a4428). The game file is encrypted: the page asks for a password.
+A test build of the game Explodigoo, version 0.5.0 (aa40dca). The game file is encrypted: the page asks for a password.
 
 - The game sends nothing. A tester gives feedback by hand: "Copy report" in the feedback form puts it on the clipboard. Please put no names in it.
 - The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester copies them.
